@@ -15,7 +15,7 @@ Welcome to the Requests wiki!
 
 # Project Workflow
 
-## Roles:
+## Roles
 - The **assigner** requests the job.
 - The **assignee** does the job.
 - The assignee's **teammates** help the assignee do the job.

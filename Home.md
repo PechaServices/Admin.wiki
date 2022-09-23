@@ -40,7 +40,7 @@ The assignee creates a Github project for the job and adapts the columns in the 
 ### 6. Create issues
 The assignee converts each item in the RFC work plan into an issue and assigns it to both the job's repository and its Github project.
 
-## 7. Assign issues
+### 7. Assign issues
 The assignee assigns each issue to themselves or their teammates if working as a team.
 
 ### 8. Assign milestones

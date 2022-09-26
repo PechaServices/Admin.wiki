@@ -18,7 +18,7 @@ Welcome to the Requests wiki!
 ## ལས་འགན།
 - **ལས་ཀ་མངགས་གཏོང་མཁན་** གྱིས་ལས་ཀ་དེའི་སྙན་ཞུ་འབྲི་རྒྱུ།
 - **ལས་ཀ་སྒྲུབ་མཁན་** གྱིས་ལས་ཀ་དེ་ལག་བསྟར་བྱ་རྒྱུ།
-- ལས་ཀ་སྒྲུབ་མཁན་དེའི་**ལས་གྲོགས་** ཀྱིས་ལས་ཀ་སྒྲུབ་མཁན་ལ་ལག་བསྟར་རམ་འདེགས་བྱ་རྒྱུ།
+- ལས་ཀ་སྒྲུབ་མཁན་དེའི་**ལས་གྲོགས་** ཀྱིས་ལས་ཀ་སྒྲུབ་མཁན་ལ་ལས་ཀ་ལག་བསྟར་གྱི་རམ་འདེགས་བྱ་རྒྱུ།
 
 ## ལས་ཀའི་གོ་རིམ།
 
@@ -46,11 +46,11 @@ Welcome to the Requests wiki!
 ### 8. milestones ལས་ཀའི་མཚམས་རྟགས་འགོད་པ། 
 ལས་ཀ་མངགས་གཏོང་མཁན་དང་ལས་སྒྲུབ་མཁན་གཉིས་ཀྱིས་འབྲེལ་ཡོད་ཀྱི་issues རྣམས་ཚོགས་པའི་ལས་གཞིའི་ OKR དང་ཡང་ན་ KPI གང་རུང་གཞིར་བཟུང་གིས་ལས་ཀའི་མཚམས་སུ་གྷི་ཐབ་ཀྱི་ལས་ཀའི་མཚམས་རྟགས་ཏེ་ Github Milestones འཇོག་དགོས།
 
-### 9. Do the work and create pull requests
-The assignee and their teammate, if any, do the work and add commits to one pull request per issue/task.
+### 9. ལས་ཀ་བྱས་པ་དང་ pull requests རེ་ཞུ།
+ལས་ཀ་སྒྲུབ་མཁན་དང་ལས་གྲོགས་གང་ཡིན་རུང་ལས་ཀ་དེ་བསྒྲུབས་པ་དང་issue/task རེ་རེར་pull request རེ་རེ་འཇོག་དགོས།
 
-### 10. Merge requests
-The assigner reviews each pull request, asks for changes if needed, and  signs off on the work by merging the PR. After merging the PR, the assigner moves the issue to the completed section of the project board.
+### 10. Merge requests མཉམ་སྦྱར་རེ་ཞུ་བྱེད་པ།
+ལས་ཀ་མངགས་གཏོང་མཁན་གྱིས་pull request རེ་ཞུ་འབྱོར་བ་རྣམས་རེ་རེ་བཞིན་བསྐྱར་ཞིབ་བྱས་ཏེ་ལེགས་བཅོས་དགོས་རིགས་ལ་དེ་བཞིན་བྱེད་བཅུགས་རྗེས། ལས་ཀ་དེ་ངོས་ལེན་དང་མཉམ་སྦྱར་བྱས་ཏེ་དེའི་ལས་མཇུག་བསྡུ་དགོས། རེ་ཞུ་དེ་དག་མཉམ་སྦྱར་བྱས་རྗེས་ལས་ཀ་མངགས་གཏོང་མཁན་གྱིས་issueདེ་སྤྱིའི་མ་ཕྱིའི་ལས་གཞིའི་ནང་སྤོ་དགོས་པ་བཅས་སོ།།
 
 Welcome to the Requests wiki!
 

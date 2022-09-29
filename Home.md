@@ -1,2 +1,2 @@
-Welcome to the Requests wiki!
+Welcome to the Pecha Jobs Admin wiki!
 

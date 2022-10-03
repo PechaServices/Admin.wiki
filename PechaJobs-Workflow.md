@@ -18,13 +18,13 @@ The Team Lead writes an RFC to show that they understand the work and have a pla
 The Job Manager reviews the RFC and meets with the Team Lead to go over it. Once the Job Manager is satisfied with the Team Lead's plan, the Job Manager signs off on the RFC.
 
 ### 4. Create a repository
-The Team Lead creates a job repository and updates its readme file.
+The Team Lead creates a job repository, updates its readme file, and transfers the RFC to the new repo.
 
-### 5. Create a Github project
-The Team Lead creates a Github project for the job and adapts the columns in the project board to the key phases of the work plan.
-
-### 6. Create issues
+### 5. Create issues
 The Team Lead converts each item in the RFC work plan into an issue and assigns it to both the job's repository and its Github project.
+
+### 6. Create a Github project
+The Team Lead creates a Github project for the job and adapts the columns in the project board to the key phases of the work plan.
 
 ### 7. Assign issues
 The Team Lead assigns each issue to themselves or their Teammates if working as a team.

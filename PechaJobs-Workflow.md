@@ -33,7 +33,7 @@ The Team Lead assigns each issue to themselves or their Teammates if working as 
 The Job Owner and Team Lead assign relevant issues to Github milestones according to the OKRs or KPIs of the project or organization.
 
 ### 9. Do the work and create pull requests
-The Team Lead and their teammate, if any, do the work and add commits to one pull request per issue/task.
+The Team Lead and their teammates, if any, do the work and add commits to one pull request per issue/task.
 
 ### 10. Merge requests
 The Job Owner reviews each pull request, asks for changes if needed, and  signs off on the work by merging the PR. After merging the PR, the Job Owner moves the issue to the completed section of the project board.

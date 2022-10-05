@@ -20,17 +20,17 @@ The Job Owner reviews the RFC and meets with the Team Lead to go over it. Once t
 ### 4. Create a repository
 The Team Lead creates a job repository, updates its readme file, and transfers the RFC to the new repo.
 
-### 5. Create issues
-The Team Lead converts each item in the RFC work plan into an issue and assigns it to both the job's repository and its Github project.
-
-### 6. Create a Github project
+### 6. Create a Github project and milestones
 The Team Lead creates a Github project for the job and adapts the columns in the project board to the key phases of the work plan.
 
-### 7. Assign issues
+### 5. Convert work plan items into issues
+The Team Lead converts each item in the RFC work plan into an issue and assigns it to both the job's repository and its Github project.
+
+### 7. Assign issues to the team
 The Team Lead assigns each issue to themselves or their Teammates if working as a team.
 
-### 8. Assign milestones
-The Job Owner and Team Lead assign relevant issues to Github milestones according to the OKRs or KPIs of the project or organization.
+### 8. Assign milestones to issues
+The Job Owner and Team Lead assign issues to milestones.
 
 ### 9. Do the work and create pull requests
 The Team Lead and their teammates, if any, do the work and add commits to one pull request per issue/task.

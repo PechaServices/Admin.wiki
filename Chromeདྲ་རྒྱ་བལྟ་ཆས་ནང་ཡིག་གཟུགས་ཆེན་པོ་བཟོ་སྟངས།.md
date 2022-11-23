@@ -4,6 +4,7 @@
 ![image](https://user-images.githubusercontent.com/109784146/202903106-01d873a2-b8a9-4cd0-9322-d0976cc693ff.png)
 ![image](https://user-images.githubusercontent.com/109784146/202903412-ba91ab3e-44b6-4173-b1f0-e5ea0455734e.png)
 ![image](https://user-images.githubusercontent.com/109784146/203303615-2a423477-20fa-4895-8007-6b1c566b5fa3.png)
+ཡིག་གཟུགས་འདེམ་ས་འདི་ནས་རེད། འདིར་ཡིག་གཟུགས་དུ་མ་ཞིག་ཡོད་མོད། གཤམ་གྱི་དམར་རྟགས་བརྒྱབ་པ་དེ་གདམ་དགོས།
 ![image](https://user-images.githubusercontent.com/109784146/203467302-d000adff-73e6-4850-88f7-096d655c7fc7.png)
 
 འདིར་Qomolangma-Uchen Sarchung ཡིག་གཟུགས་འདེམ་དགོས། 

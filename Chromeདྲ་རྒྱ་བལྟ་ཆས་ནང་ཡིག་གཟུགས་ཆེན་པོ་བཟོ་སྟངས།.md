@@ -6,4 +6,6 @@
 ![image](https://user-images.githubusercontent.com/109784146/203303615-2a423477-20fa-4895-8007-6b1c566b5fa3.png)
 ![image](https://user-images.githubusercontent.com/109784146/203467302-d000adff-73e6-4850-88f7-096d655c7fc7.png)
 
+འདིར་Qomolangma-Uchen Sarchung ཡིག་གཟུགས་འདེམ་དགོས། 
+
 
